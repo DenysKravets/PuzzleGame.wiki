@@ -1,6 +1,7 @@
-**List All Products**
+**Add product**
 ----
-  <_Additional information about your API call. Try to use verbs that match both request type (fetching vs modifying) and plurality (one vs multiple)._>
+  This methods allows administrator / manager to add products to application using authentication key,
+  for testing purpuses this key can be used "LNEV8aJib8JtQGwLWiYr7WiplBnweuF2"
 
 * **URL**
 
@@ -8,7 +9,7 @@
 
 * **Method:**
   
-  `GET`
+  `POST`
   
 *  **URL Params**
 
